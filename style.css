@@ -849,3 +849,65 @@ body {
     height: 100vh;
     z-index: 100;
 }
+
+/* ===== HOME SECTION VISIBILITY UPGRADE ===== */
+
+/* Main heading */
+#home h1 {
+    color: #F8FAFC;
+    font-weight: 800;
+    text-shadow: 0 0 15px rgba(0, 229, 255, 0.15);
+}
+
+/* Your name */
+#home h1 span {
+    background: linear-gradient(
+        90deg,
+        #00E5FF,
+        #67E8F9,
+        #A78BFA
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: none;
+}
+
+/* Welcome text */
+#home .welcome {
+    color: #67E8F9;
+    font-weight: 700;
+}
+
+/* Subtitle */
+#home h2 {
+    color: #00E5FF;
+    text-shadow: 0 0 12px rgba(0, 229, 255, 0.35);
+}
+
+/* Introduction paragraph */
+#home > p:not(.welcome) {
+    color: #E2E8F0;
+}
+
+/* Resume button */
+.resume-btn {
+    background: linear-gradient(90deg, #0891B2, #06B6D4);
+    color: #FFFFFF;
+    border: 1px solid #67E8F9;
+    box-shadow: 0 0 15px rgba(0, 229, 255, 0.2);
+}
+
+.resume-btn:hover {
+    background: linear-gradient(90deg, #06B6D4, #0891B2);
+    box-shadow: 0 0 25px rgba(0, 229, 255, 0.5);
+}
+
+/* Other buttons */
+.btn {
+    background: linear-gradient(90deg, #0891B2, #2563EB);
+}
+
+.btn:hover {
+    box-shadow: 0 0 22px rgba(0, 229, 255, 0.4);
+}
